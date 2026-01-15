@@ -1,0 +1,12 @@
+# VS Studio
+x64/
+*.vcxproj
+*.vcxproj.user
+*.filters
+*.sln
+Debug/
+Release/
+*.obj
+*.exe
+*.pdb
+*.ilk
